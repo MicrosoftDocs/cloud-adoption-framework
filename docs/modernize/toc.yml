@@ -1,0 +1,12 @@
+items:
+- name: Modernization guidance
+  expanded: true
+  items:
+  - name: 1. Prepare
+    href: prepare-organization-cloud-modernization.md
+  - name: 2. Plan
+    href: plan-cloud-modernization.md
+  - name: 3. Execute
+    href: execute-cloud-modernization.md
+  - name: 4. Optimize
+    href: optimize-after-cloud-modernization.md

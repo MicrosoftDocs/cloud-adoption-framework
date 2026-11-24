@@ -1,0 +1,12 @@
+items:
+- name: Cloud-native guidance
+  expanded: true
+  items:
+  - name: 1. Plan
+    href: plan-cloud-native-solutions.md
+  - name: 2. Build
+    href: build-cloud-native-solutions.md
+  - name: 3. Execute
+    href: deploy-cloud-native-solutions.md
+  - name: 4. Optimize
+    href: optimize-cloud-native-solutions.md

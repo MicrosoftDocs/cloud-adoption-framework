@@ -36,71 +36,81 @@ additionalContent:
 
   # Supports up to 3 sections
   sections:
-    - title: Azure adoption # < 60 chars (optional)
-      summary: Roadmap to help decision makers adopt Azure successfully.
+    - title: Azure foundation # < 60 chars (optional)
+      summary: The foundation every organization should have to be successful in Azure.
      # < 160 chars (optional)
       items:
 
         # Card
         - title: Strategy
-          summary: Define business justification and Azure adoption outcomes.
-          url: ./strategy/index.md
+          summary: Define the direction of your Azure adoption.
+          url: ./strategy/azure-adoption-strategy.md
 
         # Card
-        - title: Plan
-          summary: Prepare people, processes, and technology for Azure adoption.
-          url: ./plan/prepare-organization-for-cloud.md
+        - title: Planning
+          summary: Prepare your organization for Azure adoption.
+          url: ./plan/azure-adoption-planning.md
+        
         # Card
-        - title: Ready
-          summary: Prepare your Azure landing zone.
+        - title: Architecture (Ready)
+          summary: Architecture for your Azure adoption.
           url: ./ready/index.md
 
         # Card
-        - title: Migrate
-          summary: Migrate your workloads to Azure from on-premises and other clouds.
-          url: ./migrate/plan-migration.md
-
-        # Card
-        - title: Modernize
-          summary: Improve your existing workloads to better meet business needs.
-          url: ./modernize/prepare-organization-cloud-modernization.md
-        
-        # Card
-        - title: Cloud-native
-          summary: Build new cloud-native workloads and features in Azure.
-          url: ./cloud-native/plan-cloud-native-solutions.md
-
-        # Card
-        - title: Govern
+        - title: Governance
           summary: Govern your entire Azure environment.
           url: ./govern/index.md
 
         # Card
-        - title: Secure
+        - title: Security
           summary: Secure your entire Azure environment.
           url: ./secure/overview.md
 
         # Card
-        - title: Manage
+        - title: Management
           summary: Manage your entire Azure environment.
           url: ./manage/index.md
 
-    - title: Key adoption scenarios # < 160 chars (optional)
-      summary: These scenarios plug into your Azure landing zone and operational processes.
+    - title: Adoption scenarios # < 160 chars (optional)
+      summary: How to build on your foundation and navigate common adoption scenarios.
       items: 
 
-      - title: Unified data platform
-        summary: How to create a unified data platform for analytics and AI. 
-        url: ./data/executive-strategy-unified-data-platform.md
-      - title: AI adoption
-        summary: How to adopt generative and non-generative AI.
-        url: ./ai/strategy.md
-      - title: Agents
-        summary: How to adopt and govern AI agents.
-        url: ./ai-agents/executive-strategy.md
-      - title: Sovereignty
-        summary: How to meet sovereignty requirements. 
-        url: ./sovereignty/executive-strategy.md
-      - title: Azure VMware Solution
-        summary: How to adopt Azure VMware Solution.
-        url: ./azure-vmware-solution/strategy.md    
+        # Card
+        - title: Agents
+          summary: How to adopt and govern AI agents.
+          url: ./ai-agents/executive-strategy.md
+
+        # Card
+        - title: AI adoption
+          summary: How to adopt generative and non-generative AI.
+          url: ./ai/strategy.md
+
+        # Card
+        - title: Azure VMware Solution
+          summary: How to adopt Azure VMware Solution.
+          url: ./azure-vmware-solution/strategy.md
+
+        # Card
+        - title: Cloud-native
+          summary: Build new cloud-native workloads and features in Azure.
+          url: ./cloud-native/plan-cloud-native-solutions.md
+          
+        # Card
+        - title: Migration
+          summary: Migrate your workloads to Azure from on-premises and other clouds.
+          url: ./migration/readiness-discovery-inventory.md
+
+        # Card
+        - title: Modernization
+          summary: Improve your existing workloads to better meet business needs.
+          url: ./modernize/prepare-organization-cloud-modernization.md
+        
+        # Card
+        - title: Unified data platform
+          summary: How to create a unified data platform for analytics and AI. 
+          url: ./data/executive-strategy-unified-data-platform.md
+        
+        # Card
+        - title: Sovereignty
+          summary: How to meet sovereignty requirements. 
+          url: ./sovereignty/executive-strategy.md

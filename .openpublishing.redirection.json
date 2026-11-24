@@ -4164,6 +4164,101 @@
       "source_path": "docs/ai-agents/technology-solutions-plan-strategy.md",
       "redirect_url": "/azure/cloud-adoption-framework/ai-agents/executive-strategy",
       "redirect_document_id": false
+    },
+        {
+      "source_path": "docs/migrate/decommission-source-workload.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/evaluation-decommission",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/migrate/execute-migration.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/execution-cutover",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/migrate/migration-wave-planning.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/roadmap-waves",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/migrate/optimize-workloads-after-migration.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/evaluation-decommission",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/migrate/plan-migration.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/migrate/prepare-workloads-cloud.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/preparation-compatibility",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/modernize/modernization-cloud-replatform-refactor-rearchitect.md",
+      "redirect_url": "/azure/cloud-adoption-framework/modernize/prepare-organization-cloud-modernization",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/assess-workloads-for-cloud-migration.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/business-case-assessment",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/cloud-native-adoption-plan.md",
+      "redirect_url": "/azure/cloud-adoption-framework/cloud-native/plan-cloud-native-solutions",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/discover-existing-workload-inventory.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/document-cloud-adoption-plan.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/estimate-total-cost-of-ownership.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/migration-adoption-plan.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/roadmap-waves",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/prepare-organization-for-cloud.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/prepare-people-for-cloud.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/select-cloud-migration-strategy.md",
+      "redirect_url": "/azure/cloud-adoption-framework/migration/rationalization-strategies",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/plan/shared-management-operating-model.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/strategy/index.md",
+      "redirect_url": "/azure/cloud-adoption-framework/strategy/azure-adoption-strategy",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/strategy/inform/cost-efficiency.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
     }
    ]  
 }

@@ -9,6 +9,13 @@ ms.date: 02/03/2025
 
 # Security considerations for your cloud strategy
 
+> [!IMPORTANT]
+> **Deprecation notice:** This article is deprecated and is no longer being updated. As a result, the article might no longer represent current best practices. The article will be removed on December 30, 2026, to ensure the Cloud Adoption Framework provides current guidance for decision makers.
+>
+> Use the [Security](/azure/cloud-adoption-framework/secure/overview) guidance instead.
+>
+> If you want to save this article, select **Download a PDF** at the bottom left of this page.
+
 You need a well-designed security strategy for a successful cloud adoption. If your organization uses traditional on-premises environments, you should evaluate your cloud expertise and specifically focus on cloud security. To manage security in the cloud, you might need to significantly change your security team structure and overall security approach.
 
 Potential changes to your organization might introduce stress and conflict. For a successful cloud adoption, ensure that your management teams provide support and clearly present changes to other teams.

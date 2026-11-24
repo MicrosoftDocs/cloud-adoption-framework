@@ -10,6 +10,13 @@ ms.update-cycle: 1095-days
 
 # Define your cloud strategy team
 
+> [!IMPORTANT]
+> **Deprecation notice:** This article is deprecated and is no longer being updated. As a result, the article might no longer represent current best practices. The article will be removed on December 30, 2026, to ensure the Cloud Adoption Framework provides current guidance for decision makers.
+>
+> Use the new [Strategy](../strategy/azure-adoption-strategy.md) guidance instead.
+>
+> If you want to save this article, select **Download a PDF** at the bottom left of this page.
+
 This article outlines the process for defining your cloud strategy team. A cloud strategy team or function defines the motivations and business objectives for cloud adoption and transformation projects. These functions validate and maintain alignment between business priorities and cloud adoption efforts.
 
 :::image type="content" source="./media/caf-strategy-overview.svg" alt-text="Diagram that shows how to best consume the Cloud Adoption Framework Strategy guidance." border="false":::

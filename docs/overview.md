@@ -4,7 +4,7 @@ description: Learn how the Microsoft Cloud Adoption Framework helps your organiz
 #customer intent: As a decision maker, I want to understand how the Cloud Adoption Framework helps prepare my organization to adopt Azure and new technologies.
 author: stephen-sumner
 ms.author: pnp
-ms.date: 08/26/2026
+ms.date: 11/20/2026
 ms.update-cycle: 1095-days
 ms.topic: concept-article
 ai-usage: ai-assisted
@@ -12,47 +12,34 @@ ai-usage: ai-assisted
 
 # What is the Cloud Adoption Framework?
 
-The Microsoft Cloud Adoption Framework (CAF) helps decision makers make better decisions, faster. It provides proven guidance to reduce risk, accelerate adoption, and create a foundation that supports current and future workloads. It helps leaders create the conditions for workload teams to succeed.
+Microsoft's Cloud Adoption Framework (CAF) is a decision-making framework that helps business and technology leaders make better and faster decisions for Azure. It brings together proven practices and insights from across Microsoft to explain available options and their tradeoffs.
 
-## How the Cloud Adoption Framework works
+The Cloud Adoption Framework provides two complementary areas of guidance. The Azure foundation covers the common capabilities and processes every organization needs to succeed in Azure. Adoption scenarios build on this foundation and help organizations pursue specific scenarios, such as AI, migration, and modernization.
 
-The Cloud Adoption Framework provides a roadmap for cloud adoption. It organizes guidance into building blocks that help decision makers establish an Azure foundation and create the standards needed to support workloads over time.
+## Foundation
 
-Azure adoption is the foundation of the Cloud Adoption Framework. It helps decision makers answer key questions about why they are adopting Azure, how they will prepare their organization, and how they will operate Azure over time. The outcome is an Azure landing zone and operational standards that support all Azure workloads.
+*What should every organization do to be successful in Azure?* Organizations need a clear adoption strategy and a plan to execute it. They also need an Azure landing zone that supports their workloads and ongoing processes to govern, secure, and manage their Azure environment. The Cloud Adoption Framework provides guidance for each of these foundational areas.
 
 | Azure adoption phases | Key decision |
 |-------------|---------|-------|
-|[**1. Strategy**](/azure/cloud-adoption-framework/strategy/) | What should our Azure adoption look like? | 
-| [**2. Plan**](/azure/cloud-adoption-framework/plan/) | How will we prepare for Azure adoption? |
-| [**3. Ready**](/azure/cloud-adoption-framework/ready/) | How will we build our Azure landing zone? |
-| [**4. Adopt**](/azure/cloud-adoption-framework/adopt/) | How will we migrate, modernize, and build workloads? |
-| [**5. Govern**](/azure/cloud-adoption-framework/govern/) | How will we control our Azure environment? |
-| [**6. Secure**](/azure/cloud-adoption-framework/secure/) | How will we protect our Azure environment? |
-| [**7. Manage**](/azure/cloud-adoption-framework/manage/) | How will we operate and optimize Azure over time? | 
+| [**Strategy**](/azure/cloud-adoption-framework/strategy/) | How to navigate Azure adoption? | 
+| [**Planning**](./plan/azure-adoption-planning.md) | How to prepare for Azure adoption? |
+| [**Architecture (Ready)**](/azure/cloud-adoption-framework/ready/) | How to design an Azure landing zone? |
+| [**Governance**](/azure/cloud-adoption-framework/govern/) | How to govern usage of Azure? |
+| [**Security**](/azure/cloud-adoption-framework/secure/) | How to secure our estate on Azure? |
+| [**Management**](/azure/cloud-adoption-framework/manage/) | How to manage and grow with Azure? | 
 
-Other Cloud Adoption Framework scenarios build on this foundation. They plug into Azure adoption and provide guidance for specific business needs and technologies. See available [scenarios](#cloud-adoption-framework-scenarios).
+## Adoption scenarios
 
-## Who the Cloud Adoption Framework is for
-
-The Cloud Adoption Framework is designed for decision makers responsible for Azure adoption. It helps leaders make decisions about cloud strategy, operating models, governance, security, and cloud investments.
-
-| Role | How CAF helps |
-| --- | --- |
-|Business leaders | Align cloud investments to business outcomes and organizational goals|
-|Technology leaders | Define cloud strategy, operating models, and platform direction|
-|Platform teams | Establish an Azure landing zone and shared services| 
-|Security and governance teams | Define organizational standards, compliance requirements, and risk management approaches|
-
-## Cloud Adoption Framework scenarios
-
-Azure adoption is the primary Cloud Adoption Framework scenario. It provides the guidance needed to establish an Azure foundation. Other scenarios build on that foundation and provide guidance for specific technologies and business needs.
+*How should we approach different adoption scenarios?* Organizations can build on their Azure foundation to pursue specific business objectives and adopt new technologies. The Cloud Adoption Framework provides guidance for common scenarios. Each scenario explains the key decisions, available approaches, and proven practices that leaders can use to guide their teams.
 
 | CAF Scenario | Purpose |
 |--------------|-----------------|----------------------------------|
-| [Azure adoption](./strategy/index.md) | How to adopt Azure (foundational) |
-| [Unified data platform](./data/executive-strategy-unified-data-platform.md) | How create a unified data platform for AI and analytics |
-| [AI adoption](./ai/strategy.md) | How to adopt AI (generative and nongenerative) workloads |
-| [AI agents](./ai-agents/executive-strategy.md) | How and when to adopt AI agents |
-| [Sovereignty](./sovereignty/executive-strategy.md) | How to meet sovereignty requirements | 
+| [Agents](./ai-agents/executive-strategy.md) | How and when to adopt AI agents |
+| [AI](./ai/strategy.md) | How to adopt AI (generative and nongenerative) workloads |
 | [Azure VMware Solution](./azure-vmware-solution/strategy.md) | How to adopt Azure VMware Solution |
-
+| [Cloud-native](./cloud-native/plan-cloud-native-solutions.md) | When and how to build cloud native workloads |
+| [Migration](./migration/readiness-discovery-inventory.md) | How to migrate workloads to Azure |
+| [Modernization](./modernize/prepare-organization-cloud-modernization.md) | When and how to modernize workloads |
+| [Sovereignty](./sovereignty/executive-strategy.md) | How to meet sovereignty requirements | 
+| [Unified data platform](./data/executive-strategy-unified-data-platform.md) | How to create a unified data platform for AI and analytics |

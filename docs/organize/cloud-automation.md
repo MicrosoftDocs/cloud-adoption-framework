@@ -65,7 +65,3 @@ The cloud automation team should align activities with other areas of capability
 - Ensure solutions align with platform requirements.
 - Ensure solutions are consistently applied and meet existing governance and compliance requirements.
 - Create and validate solutions in the catalog.
-
-## Next steps
-
-As essential cloud functions align, the collective teams can help develop necessary [technical skills](../plan/prepare-people-for-cloud.md).

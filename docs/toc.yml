@@ -5,61 +5,41 @@ items:
     href: whats-new.md
   - name: Why Azure?
     href: why-azure.md
-  - name: Azure adoption
+  - name: Azure foundation
     items:
     - name: Strategy
       items:
-      - name: Overview
-        href: strategy/index.md
-      - name: 1. Determine motivations, mission and objectives
-        href: strategy/motivations.md
-      - name: 2. Define your strategy team
-        href: strategy/define-your-team.md
-      - name: 3. Prepare your organization
-        href: strategy/prepare-organizational-alignment.md
-      - name: 4. Inform your strategy
-        items:
-          - name: Cost efficiency
-            href: strategy/inform/cost-efficiency.md
-          - name: Resiliency
-            href: strategy/inform/resiliency.md
-          - name: Security
-            href: strategy/inform/security.md
-          - name: Sustainability
-            href: strategy/inform/sustainability.md
-
-    - name: Plan
-      items:
-      - name: Operating model
-        href: plan/prepare-organization-for-cloud.md
-      - name: Data governance
-        href: ./data/data-governance-unified-data-platform.md
-      - name: Skilling
-        href: plan/prepare-people-for-cloud.md
-      - name: Migration planning
+      - name: Adoption strategy
+        href: strategy/azure-adoption-strategy.md
+      - name: Deprecated
         items: 
-        - name: Discover inventory
-          href: plan/discover-existing-workload-inventory.md
-        - name: Select migration strategies
-          href: plan/select-cloud-migration-strategy.md
-        - name : Assess workloads
-          href: plan/assess-workloads-for-cloud-migration.md
-      - name: Cost estimation
-        href: plan/estimate-total-cost-of-ownership.md
-      - name: Adoption plan documentation
-        href: plan/document-cloud-adoption-plan.md
-        
-      - name: Resources
-        items:
-        - name: Shared management operations
-          href: plan/shared-management-operating-model.md
-        - name: Cloud-native adoption plan template
-          href: plan/cloud-native-adoption-plan.md
-        - name: Migration adoption plan template
-          href: plan/migration-adoption-plan.md
+        - name: 1. Determine motivations, mission and objectives
+          href: strategy/motivations.md
+        - name: 2. Define your strategy team
+          href: strategy/define-your-team.md
+        - name: 3. Prepare your organization
+          href: strategy/prepare-organizational-alignment.md
+        - name: 4. Inform your strategy
+          items:
+            - name: Resiliency
+              href: strategy/inform/resiliency.md
+            - name: Security
+              href: strategy/inform/security.md
+            - name: Sustainability
+              href: strategy/inform/sustainability.md
 
+    - name: Planning
+      items:
+      - name: 1. Operating model
+        href: plan/azure-adoption-planning.md
+      - name: 2. Responsibilities
+        href: plan/azure-adoption-planning.md#2-responsibilities
+      - name: 3. Skilling
+        href: plan/azure-adoption-planning.md#3-skilling
+      - name: 4. Support
+        href: plan/azure-adoption-planning.md#4-support
 
-    - name: Ready (Azure landing zone)
+    - name: Architecture (Ready)
       items:
       - name: What is an Azure landing zone?
         href: ready/landing-zone/index.md
@@ -357,51 +337,7 @@ items:
         - name: Abbreviations
           href: ready/azure-best-practices/resource-abbreviations.md
 
-    - name: Adopt
-      expanded: true
-      items:
-      - name: Migration
-        items:
-        - name: 1. Plan
-          href: migrate/plan-migration.md
-        - name: 2. Prepare
-          href: migrate/prepare-workloads-cloud.md
-        - name: 3. Execute
-          href: migrate/execute-migration.md
-        - name: 4. Optimize
-          href: migrate/optimize-workloads-after-migration.md
-        - name: 5. Decommission
-          href: migrate/decommission-source-workload.md
-        - name: Resources
-          items:
-          - name: Migration wave planning
-            href: migrate/migration-wave-planning.md
-      - name: Modernization
-        items:
-        - name: 1. Prepare 
-          href: modernize/prepare-organization-cloud-modernization.md
-        - name: 2. Plan
-          href: modernize/plan-cloud-modernization.md
-        - name: 3. Execute
-          href: modernize/execute-cloud-modernization.md
-        - name: 4. Optimize
-          href: modernize/optimize-after-cloud-modernization.md
-        - name: Resources
-          items:
-          - name: Modernization guides
-            href: modernize/modernization-cloud-replatform-refactor-rearchitect.md
-      - name: Cloud-native
-        items:
-        - name: 1. Plan
-          href: cloud-native/plan-cloud-native-solutions.md
-        - name: 2. Build
-          href: cloud-native/build-cloud-native-solutions.md
-        - name: 3. Deploy
-          href: cloud-native/deploy-cloud-native-solutions.md
-        - name: 4. Optimize
-          href: cloud-native/optimize-cloud-native-solutions.md
-
-    - name: Govern
+    - name: Governance
       items:
       - name: 1. Build governance team
         href: govern/build-cloud-governance-team.md
@@ -414,7 +350,7 @@ items:
       - name: 5. Monitor compliance
         href: govern/monitor-cloud-governance.md
 
-    - name: Secure
+    - name: Security
       items:
       - name: 1. Overview 
         href: secure/overview.md
@@ -433,7 +369,7 @@ items:
       - name: 8. Manage
         href: secure/manage.md
 
-    - name: Manage
+    - name: Management
       items:
       - name: 1. Ready operations
         href: manage/ready-cloud-operations.md  
@@ -444,19 +380,25 @@ items:
       - name: 4. Protect Azure
         href: manage/protect.md
   
-  - name: Key adoption scenarios
+  - name: Adoption scenarios
     items:
-    - name: Data platform
-      href: data/executive-strategy-unified-data-platform.md
-    - name: AI
-      href: ai/strategy.md
     - name: Agents
       href: ai-agents/executive-strategy.md
-    - name: Sovereignty
-      href: sovereignty/executive-strategy.md
+    - name: AI
+      href: ai/strategy.md
     - name: Azure VMware Solution
       displayName: AVS
       href: azure-vmware-solution/strategy.md
+    - name: Cloud-native
+      href: cloud-native/plan-cloud-native-solutions.md
+    - name: Migration
+      href: migration/readiness-discovery-inventory.md
+    - name: Modernization
+      href: modernize/prepare-organization-cloud-modernization.md
+    - name: Sovereignty
+      href: sovereignty/executive-strategy.md
+    - name: Unified data platform
+      href: data/executive-strategy-unified-data-platform.md
 
   - name: Resources
     items:
