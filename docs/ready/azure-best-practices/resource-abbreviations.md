@@ -13,11 +13,6 @@ ms.custom: internal, readiness, fasttrack-edit
 
 This page gives you abbreviation examples for many of the resources in Azure. The following table has *abbreviations* mapped to *resource* and *resource provider namespace*.
 
-**Azure Naming Tool:** You can use the Azure Naming Tool to standardize and automate your naming process. For more information, see [Azure Naming Tool overview](https://github.com/Azure/AzureNamingTool).
-
-<!-- cSpell:ignoreRegExp `[a-z]+-?` -->
-<!-- cspell:ignoreRegExp [_\*][a-z]+[\\-] -->
-
 ## AI + machine learning
 
 | Resource | Resource provider namespace | Abbreviation |
@@ -195,6 +190,7 @@ This page gives you abbreviation examples for many of the resources in Azure. Th
 | Azure Monitor Private Link Scope | `Microsoft.Insights/privateLinkScopes` | `ampls` |
 | Data collection endpoint | `Microsoft.Insights/dataCollectionEndpoints` | `dce` |
 | Deployment scripts | `Microsoft.Resources/deploymentScripts` | `script` |
+| Log Analytics dedicated cluster | `Microsoft.OperationalInsights/clusters` | `lac` |
 | Log Analytics workspace | `Microsoft.OperationalInsights/workspaces` | `log` |
 | Log Analytics query packs | `Microsoft.OperationalInsights/querypacks` | `pack` |
 | Management group | `Microsoft.Management/managementGroups` | `mg` |
