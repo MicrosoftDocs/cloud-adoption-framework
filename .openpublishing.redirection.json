@@ -4259,6 +4259,61 @@
       "source_path": "docs/strategy/inform/cost-efficiency.md",
       "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
       "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/antipatterns/ready-antipatterns.md",
+      "redirect_url": "/azure/cloud-adoption-framework/ready",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/organize/cloud-automation.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/organize/cloud-center-of-excellence.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/organize/cloud-data.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/organize/cloud-operations.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/organize/cost-conscious-organization.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/organize/fiefdoms-silos.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/organize/index.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/organize/organization-structures.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/organize/raci-alignment.md",
+      "redirect_url": "/azure/cloud-adoption-framework/plan/azure-adoption-planning",
+      "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/resources/tools-templates.md",
+      "redirect_url": "/azure/cloud-adoption-framework/overview",
+      "redirect_document_id": false
     }
    ]  
 }

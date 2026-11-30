@@ -17,7 +17,7 @@ Cloud adoption planning establishes the organizational capabilities needed to ex
 
 **Outcome**: By the end of planning, your organization should have an agreed cloud operating model, documented accountability for cloud activities, and a financial management approach. It should also have a plan to close capability gaps before production adoption.
 
-## 1 Operating model
+## 1. Operating model
 
 *How should we structure our people to manage the Azure cloud environment?* A cloud operating model defines how your organization distributes management responsibilities and decision-making authority across its Azure environment. 
 
@@ -31,7 +31,7 @@ Shared management is the recommended model. It separates responsibility for the 
 
 ## 2. Responsibilities 
 
-**How should we assign Azure responsibilities?* Your operating model defines how teams work together. Accountability establishes who owns decisions and who must ensure that required activities happen. The following sections identify the responsibilities that your organization must account for.
+*How should we assign Azure responsibilities?* Your operating model defines how teams work together. Accountability establishes who owns decisions and who must ensure that required activities happen. The following sections identify the responsibilities that your organization must account for.
 
 ### 2.1 Azure 
 

@@ -49,6 +49,3 @@
     - name: Secure
       tocHref: /azure/cloud-adoption-framework/secure/
       topicHref: /azure/cloud-adoption-framework/secure
-    - name: Organize
-      tocHref: /azure/cloud-adoption-framework/organize/
-      topicHref: /azure/cloud-adoption-framework/organize

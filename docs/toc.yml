@@ -424,28 +424,3 @@ items:
       href: /azure/architecture/
     - name:  Well-Architected Framework
       href: /azure/architecture/framework/
-    - name: Organize
-      items:
-      - name: Managing organization alignment
-        href: organize/index.md
-      - name: IT fiefdoms and IT silos
-        href: organize/fiefdoms-silos.md
-      - name: Required cloud functions
-        items:
-        - name: Cloud operations functions
-          href: organize/cloud-operations.md
-        - name: Cloud center of excellence functions
-          href: organize/cloud-center-of-excellence.md
-        - name: Cloud automation functions
-          href: organize/cloud-automation.md
-        - name: Cloud data functions
-          href: organize/cloud-data.md
-
-      - name: Mature teams structure
-        href: organize/organization-structures.md
-      - name: Align the RACI matrix
-        href: organize/raci-alignment.md
-      - name: Creating a cost-conscious organization
-        href: organize/cost-conscious-organization.md
-    - name: Tools
-      href: resources/tools-templates.md
