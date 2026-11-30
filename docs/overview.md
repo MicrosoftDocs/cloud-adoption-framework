@@ -29,11 +29,11 @@ The Cloud Adoption Framework provides two complementary areas of guidance. The A
 | [**Security**](/azure/cloud-adoption-framework/secure/) | How to secure our estate on Azure? |
 | [**Management**](/azure/cloud-adoption-framework/manage/) | How to manage and grow with Azure? | 
 
-## Adoption scenarios
+## Common scenarios
 
-*How should we approach different adoption scenarios?* Organizations can build on their Azure foundation to pursue specific business objectives and adopt new technologies. The Cloud Adoption Framework provides guidance for common scenarios. Each scenario explains the key decisions, available approaches, and proven practices that leaders can use to guide their teams.
+*How should we approach different common scenarios?* Organizations can build on their Azure foundation to pursue specific business objectives and adopt new technologies. The Cloud Adoption Framework provides guidance for common scenarios. Each scenario explains the key decisions, available approaches, and proven practices that leaders can use to guide their teams.
 
-| CAF Scenario | Purpose |
+| Scenario | Purpose |
 |--------------|-----------------|----------------------------------|
 | [Agents](./ai-agents/executive-strategy.md) | How and when to adopt AI agents |
 | [AI](./ai/strategy.md) | How to adopt AI (generative and nongenerative) workloads |

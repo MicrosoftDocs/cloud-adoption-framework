@@ -380,7 +380,7 @@ items:
       - name: 4. Protect Azure
         href: manage/protect.md
   
-  - name: Adoption scenarios
+  - name: Common scenarios
     items:
     - name: Agents
       href: ai-agents/executive-strategy.md

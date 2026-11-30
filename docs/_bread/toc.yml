@@ -6,9 +6,9 @@
     tocHref: /azure/cloud-adoption-framework/
     topicHref: /azure/cloud-adoption-framework
     items:
-    - name: Adoption scenarios
+    - name: Common scenarios
       tocHref: /azure/cloud-adoption-framework/scenarios/
-      topicHref: /azure/cloud-adoption-framework/overview#adoption-scenarios
+      topicHref: /azure/cloud-adoption-framework/overview#common-scenarios
       items:
       - name: AI adoption
         tocHref: /azure/cloud-adoption-framework/ai/

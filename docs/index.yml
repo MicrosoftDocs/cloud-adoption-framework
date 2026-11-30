@@ -71,8 +71,8 @@ additionalContent:
           summary: Manage your entire Azure environment.
           url: ./manage/index.md
 
-    - title: Adoption scenarios # < 160 chars (optional)
-      summary: How to build on your foundation and navigate common adoption scenarios.
+    - title: Common scenarios # < 160 chars (optional)
+      summary: How to build on your foundation and navigate common customer scenarios.
       items: 
 
         # Card
