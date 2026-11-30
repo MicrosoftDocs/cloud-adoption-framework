@@ -2,7 +2,7 @@
 title: Governance recommendations for AI workloads on Azure infrastructure
 description: Learn how to govern AI workloads on Azure infrastructure.
 author: stephen-sumner
-ms.author: rajanaki
+ms.author: pnp
 ms.date: 04/30/2025
 ms.topic: concept-article
 ---

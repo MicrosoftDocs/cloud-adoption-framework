@@ -1,7 +1,7 @@
 ---
 title: Limit cross-tenant private endpoint connections in Azure
 description: Learn how to limit cross-tenant private endpoint connections to prevent data leakage and meet security and compliance goals.
-author: MarvinBuss
+author: stephen-sumner
 ms.author: mabuss
 ms.date: 01/11/2023
 ms.topic: concept-article

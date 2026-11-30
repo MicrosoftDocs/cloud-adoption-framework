@@ -1,7 +1,7 @@
 ---
 title: DevOps considerations
 description: Design area guidance for DevOps considerations in Azure Landing Zones.
-author: alguadam
+author: stephen-sumner
 ms.author: alguadam
 ms.date: 06/24/2022
 ms.topic: concept-article

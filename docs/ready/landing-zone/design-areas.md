@@ -1,8 +1,8 @@
 ---
 title: Azure landing zone design areas
 description: Learn how to evaluate a set of standard considerations that are used to define an Azure landing zone.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 09/03/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article

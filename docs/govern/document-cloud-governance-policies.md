@@ -1,7 +1,7 @@
 ---
 title: Document cloud governance policies
 description: Learn to document effective cloud governance policies. Create a cloud governance framework to mitigate risks and define standards for cloud use.
-author: larzstridh
+author: stephen-sumner
 ms.author: pnp
 ms.date: 05/22/2025
 ms.topic: concept-article

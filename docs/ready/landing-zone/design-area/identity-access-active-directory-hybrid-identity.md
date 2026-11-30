@@ -1,7 +1,7 @@
 ---
 title: Hybrid identity with Active Directory and Microsoft Entra ID in Azure landing zones
 description: Learn about considerations and recommendations to design and implement Microsoft Entra ID and hybrid identity for Azure landing zones.
-author: soderholmd
+author: stephen-sumner
 ms.author: dsoderholm
 ms.topic: concept-article
 ms.date: 10/15/2025

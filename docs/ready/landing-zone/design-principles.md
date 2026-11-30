@@ -1,8 +1,8 @@
 ---
 title: Azure landing zone design principles
 description: Learn about the design principles that influence the design areas for enterprise-scale landing zone implementations.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 09/03/2025
 ms.topic: concept-article
 ms.custom: think-tank

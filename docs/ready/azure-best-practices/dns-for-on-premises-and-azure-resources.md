@@ -1,7 +1,7 @@
 ---
 title: DNS for On-Premises and Azure
 description: Learn about key design considerations and recommendations surrounding DNS for on-premises and Microsoft Azure environments.
-author: sitarant
+author: stephen-sumner
 ms.author: sitarant
 ms.date: 01/10/2025
 ms.topic: concept-article

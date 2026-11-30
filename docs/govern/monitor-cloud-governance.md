@@ -1,7 +1,7 @@
 ---
 title: Monitor cloud compliance
 description: Learn to monitor compliance to measure governance over time. Automate monitoring and alerting for rapid remediation of noncompliance.
-author: larzstridh
+author: stephen-sumner
 ms.author: pnp
 ms.date: 05/22/2025
 ms.topic: concept-article

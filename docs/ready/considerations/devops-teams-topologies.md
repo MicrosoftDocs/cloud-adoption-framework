@@ -2,7 +2,7 @@
 title: DevOps teams topologies
 description: Learn how to structure teams with DevOps principles in Azure Landing Zones to balance operational control and development agility. Optimize team topologies for faster delivery and innovation.
 #customer intent: As a technology lead, I want to understand how to structure platform teams so that I can ensure consistent governance and security across Azure Landing Zones.
-author: alguadam
+author: stephen-sumner
 ms.author: alguadam
 ms.reviewer: ssumner
 ms.date: 01/09/2026

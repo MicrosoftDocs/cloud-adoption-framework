@@ -1,7 +1,7 @@
 ---
 title: Plan for landing zone network segmentation
 description: Examine key design considerations and recommendations surrounding network segmentation in an Azure landing zone.
-author: sebassem
+author: stephen-sumner
 ms.author: ssumner
 ms.date: 07/31/2024
 ms.topic: concept-article

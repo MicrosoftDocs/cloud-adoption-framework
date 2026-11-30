@@ -1,8 +1,8 @@
 ---
 title: Azure landing zone frequently asked questions (FAQ)
 description: The Azure landing zone frequently asked questions (FAQ) provide answers to common questions asked about the Azure landing zone architecture.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 07/01/2025
 ms.topic: concept-article
 ms.custom: think-tank, UpdateFrequency2, devx-track-terraform

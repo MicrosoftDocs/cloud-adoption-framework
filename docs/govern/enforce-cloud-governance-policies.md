@@ -1,7 +1,7 @@
 ---
 title: Enforce cloud governance policies
 description: Learn to enforce cloud governance policies in Azure environments. Use automated and manual approaches to ensure compliance and maintain cloud governance.
-author: larzstridh
+author: stephen-sumner
 ms.author: pnp
 ms.date: 05/22/2025
 ms.topic: concept-article

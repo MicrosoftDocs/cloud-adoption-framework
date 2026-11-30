@@ -1,8 +1,8 @@
 ---
 title: Security control mapping with Azure landing zone
 description: Learn about security control mapping with Azure landing zone for regional and other regulatory compliance.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.topic: concept-article
 ---

@@ -1,8 +1,8 @@
 ---
 title: Prepare your landing zone for migration
 description: Learn about the tasks that you need to complete after an Azure landing zone deployment to ensure that the technical environment supports migrations.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 08/25/2025
 ms.topic: concept-article
 ms.collection: 

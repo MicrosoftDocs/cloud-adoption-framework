@@ -1,8 +1,8 @@
 ---
 title: Platform automation and DevOps design area
 description: Learn how platform automation and DevOps evaluate opportunities to modernize your approach to environmental deployment with infrastructure as code options.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article

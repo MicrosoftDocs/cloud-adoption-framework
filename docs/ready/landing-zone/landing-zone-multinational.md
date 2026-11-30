@@ -1,8 +1,8 @@
 ---
 title: Modify an Azure landing zone architecture to meet requirements across multiple locations
 description: Learn how to modify an Azure landing zone so it complies with the regulatory requirements of various geographic locations.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.topic: concept-article
 ---

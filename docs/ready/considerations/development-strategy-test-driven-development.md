@@ -1,7 +1,7 @@
 ---
 title: Test-driven development for Azure Landing Zones
 description: Test-driven development for Azure Landing Zones.
-author: elbatane
+author: stephen-sumner
 ms.author: elbatane
 ms.date: 06/28/2022
 ms.topic: concept-article

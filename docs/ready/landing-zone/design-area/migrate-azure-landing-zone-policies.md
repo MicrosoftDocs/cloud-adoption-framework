@@ -1,8 +1,8 @@
 ---
 title: Migrate Azure landing zone custom policies to Azure built-in policies
 description: Learn how to use governance guidance to migrate previously deployed Azure landing zone policies to Azure built-in policies.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.topic: concept-article
 ms.custom: internal, devx-track-bicep, devx-track-terraform, UpdateFrequency2
