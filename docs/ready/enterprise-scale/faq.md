@@ -106,21 +106,18 @@ Subscription reuse is the process of reissuing an existing subscription to a new
 
 ### Why should I consider reusing subscriptions?
 
-In general, we recommend that customers adopt the [Subscription Democratization design principle](../landing-zone/design-principles.md#subscription-democratization). However, there are specific circumstances where subscription reuse isn't  possible or recommended.
-
-> [!TIP]
-> Watch the YouTube video on the Subscription Democratization design principle here: [Azure Landing Zones - How many subscriptions should I use in Azure?](https://youtu.be/R-5oeguxFpo)
+In general, we recommend that customers adopt the [Subscription Democratization design principle](../landing-zone/design-principles.md#subscription-democratization). However, there are specific circumstances where subscription reuse isn't possible or recommended.
 
 You should consider subscription reuse if you meet one of the following circumstances:
 
-- You have an Enterprise Agreement (EA) and plan to create more than 5,000 subscriptions on a single EA Account Owner Account (billing account), including deleted subscriptions.
-- You have a Microsoft Customer Agreement (MCA) or Microsoft Partner Agreement MPA and plan to have more than 5,000 active subscriptions. To learn more about subscription limits, see [Billing accounts and scopes in the Azure portal](/azure/cost-management-billing/manage/view-all-accounts).
-- You're a pay-as-you-go customer.
+- You plan to exceed the subscription limit for your billing account or agreement type. Deleted subscriptions don't count against the subscription limit for any agreement type. Subscriptions in any other state, including Warned and Disabled, still count. For subscription limits, see [Billing accounts and scopes in the Azure portal](/azure/cost-management-billing/manage/view-all-accounts).
 - You use a Microsoft Azure Sponsorship.
 - You commonly create:
     1. Ephemeral lab or sandbox environments
     1. Demo environments for proofs-of-concept (POCs) or minimum viable products (MVP), including independent software vendors (ISV) for customer demo/trial access
     1. Training environments, such as MSPs/Trainer's learner environments
+
+
 
 ### How do I reuse subscriptions?
 
