@@ -11,55 +11,59 @@ ai-usage: ai-assisted
 
 # Strategy for Azure adoption
 
-*This article provides an executive overview of Azure adoption and answers the key questions decision makers need to make an informed adoption decision.*
+*This article helps decision makers set an Azure adoption strategy that connects business priorities to technology decisions.*
 
-At this point, your organization should have already decided to adopt Azure. If you haven't made that decision, review [Why Azure?](../why-azure.md) to determine whether Azure aligns with your goals.
+Your organization should already have decided to adopt Azure. If it hasn't, [Why Azure?](../why-azure.md) can help decision makers judge whether Azure fits their goals. An Azure adoption strategy defines Azure's role and the direction teams follow. It also gives leaders a basis for prioritizing investments and measuring success.
 
-Your Azure adoption strategy formalizes the connection between business priorities and technology decisions. It defines Azure's role in your technology environment and establishes the direction teams should follow. The strategy also provides a basis for prioritizing investments and measuring success.
+**Outcome**: Your organization has a clear Azure adoption strategy that aligns Azure investments with business priorities and defines how leaders measure success.
 
-**Outcome**: Your organization has a clear cloud adoption strategy that aligns Azure investments with business priorities and establishes how success will be measured.
+## 1. Azure's role
 
-## 1. Why the cloud?
+*Which role should we give Azure in our technology environment?* Azure's role is the place Azure holds next to other clouds and on-premises infrastructure. It tells teams where to build and run workloads by default. These practices set the basis for the choice and show when each approach fits and what it trades away:
 
-Your organization has already identified its business motivations for adopting Azure. These motivations should be formally communicated through a cloud adoption charter or similar leadership announcement so teams understand the reasons behind the decision.
+- **Basis for the choice**: Your business motivations should be the basis for choosing Azure's role. The strategy should state where teams build and operate workloads by default and which circumstances justify another environment.
 
-Common motivations include reducing costs or changing expenditure from capital to operational spending. Other motivations include improving resilience and accelerating innovation. Your organization should explain which outcomes matter most because these priorities influence where Azure fits into its technology environment and which solutions teams should prefer.
+- **Cloud-only**: Cloud-only means all your workloads run in the cloud. This approach is common for startups and organizations without existing infrastructure investments. It provides access to cloud-native capabilities and removes the need to maintain physical infrastructure. The strategy should establish Azure as the cloud platform and set expectations for cloud-native development. The main tradeoff is ongoing consumption costs that need active management.
 
-## 2. What’s Azure’s role?
+- **Multi-cloud**: Multi-cloud means Azure runs alongside other cloud providers. This approach makes sense when existing investments or business requirements justify more than one provider. The strategy should define which cloud teams use by default for each workload category and when teams can choose another provider. It should also state whether the clouds serve distinct purposes or provide redundancy. Multi-cloud offers more provider choice, but it adds operational complexity. It also requires expertise across platforms and relationships with several vendors.
 
-Your organization should define Azure's role in its technology environment. Your business motivations should guide this direction. The strategy should establish where teams are expected to build and operate workloads, along with the circumstances that justify using other environments.
+- **Hybrid**: Hybrid means Azure runs alongside on-premises infrastructure. This approach is common for established organizations with existing systems. The strategy should define which workloads belong in Azure and which stay on-premises. It should also state whether teams build new workloads in Azure by default, which is a cloud-first preference. Another choice is whether either environment supports the other's disaster recovery. Hybrid gives teams the flexibility to use both environments, but maintaining both raises operational costs and complexity.
 
-Common approaches include:
+- **On-premises-first**: On-premises-first means your organization prefers its own infrastructure and uses Azure selectively. This approach makes sense when regulatory requirements or existing investments favor on-premises operations. The strategy should define Azure's permitted uses, such as backup storage or disaster recovery, and when teams can deploy workloads to Azure instead of on-premises infrastructure. This approach provides direct infrastructure control but can require significant capital expenditure and longer provisioning times. It can also limit access to newer cloud capabilities.
 
-- **Cloud-only**: Your organization builds and operates its workloads in the cloud. This approach is common for startups and organizations without existing infrastructure investments. It provides access to cloud-native capabilities and avoids the need to maintain physical infrastructure. Your organization should establish Azure as its cloud platform and set expectations for cloud-native development. The main tradeoff is ongoing consumption costs that require active management.
+## 2. Technology preferences
 
-- **Multi-cloud**: Your organization uses Azure alongside other cloud providers. This approach makes sense when existing investments or business requirements justify multiple providers. Your organization should define which cloud is preferred for different workload categories and when teams can choose another provider. It should also determine whether multiple clouds serve distinct purposes or provide redundancy. This approach offers greater provider choice but increases operational complexity and requires expertise across platforms and relationships with multiple vendors.
+*Which technology preferences should we set for our teams?* Technology preferences are broad defaults that steer teams toward solutions that support the business motivations, such as a preference for platform as a service (PaaS) over infrastructure as a service (IaaS). The biggest factor in these preferences is how much of the technology stack your teams manage and how much Microsoft manages. With IaaS, teams manage virtual machines and operating systems. With PaaS, teams deploy workloads without managing virtual machines or operating systems. These practices show how to state a preference and how common motivations translate into one, with what each trades away:
 
-- **Hybrid**: Your organization uses Azure alongside on-premises infrastructure. This approach is common for established organizations with existing systems. Your organization should define which workloads belong in Azure and which should remain on-premises. It should also establish whether Azure is preferred for new development and whether either environment supports the other's disaster recovery needs. Hybrid provides flexibility to use both environments, but maintaining them increases operational costs and complexity.
+- **Preference statements**: The strategy should state each preference and its rationale without prescribing individual workload architectures. Technical teams then evaluate specific solutions against workload requirements.
 
-- **On-premises-first**: Your organization prefers its own infrastructure and uses Azure selectively. This approach makes sense when regulatory requirements or existing investments favor on-premises operations. Your organization should define Azure's permitted uses, such as backup storage or disaster recovery, and establish when teams can deploy workloads to Azure instead of on-premises infrastructure. This approach provides direct infrastructure control but can require significant capital expenditure and longer provisioning times. It can also limit access to newer cloud capabilities.
+- **Less infrastructure management**: An organization that wants to reduce infrastructure management should prefer PaaS over IaaS where practical. Microsoft then manages operating systems and runtime environments, so teams spend less time on maintenance. Some workloads need small code changes to run on PaaS. The strategy shouldn't assume that PaaS or software as a service (SaaS) moves every responsibility to Microsoft, because your organization always keeps responsibility for its data and identities.
 
-These approaches can overlap. For example, an organization can adopt a cloud-first preference for new development within a hybrid environment.
+- **Migration speed**: An organization that prioritizes migration speed might initially favor moving workloads with minimal changes. This approach lowers migration risk and business disruption. When teams move workloads to virtual machines, they keep responsibility for the operating systems. The move also doesn't fix existing performance or reliability problems.
 
-## 3. What’s our responsibility preference?
+## 3. Success measures
 
-Your organization should communicate any broad technology preferences that support its business motivations. These preferences tie into how much responsibility you want teams taking on. This decision will guide technical decisions without prescribing individual workload architectures.
+*How should we measure whether Azure adoption delivers its intended business outcomes?* Success measures show whether Azure adoption delivers the outcomes your organization expects from each business motivation. They help teams prioritize investments and give leadership a basis for reviewing progress. These practices help decision makers set measures that track real business results:
 
-For example, an organization seeking to reduce infrastructure management might prefer platform as a service (PaaS) over infrastructure as a service (IaaS) when practical. An organization prioritizing migration speed might initially favor solutions that require fewer application changes.
+- **Measures tied to business motivations**: The strategy should set at least one measure for each business motivation, starting with the highest priorities. For example, an organization adopting Azure to accelerate innovation might track delivery speed. One adopting Azure to reduce costs might measure changes in total operating costs. Leaders shouldn't measure cost alone. Choices that focus only on minimizing spending can undermine business goals, so cost measures belong next to measures of the value Azure delivers.
 
-The strategy should establish these preferences and explain their rationale. Technical teams can then evaluate specific solutions against workload requirements.
+- **Baselines**: Teams should record a baseline for each measure so leaders can compare results with the starting point.
 
-## 4. How to measure success?
+- **Ownership and review**: Each measure should have a named owner. Leadership should review results on a set cadence and adjust adoption priorities when results fall short.
 
-Your organization should establish expectations for measuring whether Azure adoption delivers its intended business outcomes.
+## 4. Azure charter
 
-The strategy should identify the outcomes that matter most and direct teams to establish appropriate measures and baselines. For example, an organization seeking faster innovation might track delivery speed. One seeking cost efficiency might measure changes in total operating costs.
+*How should we communicate our Azure adoption strategy across the organization?* Your organization already knows why it's adopting Azure, what role Azure plays and how leaders measure success. Teams need to know too, because those decisions shape the choices they make every day. A formal charter turns leadership decisions into a shared direction that teams can follow. These practices help leaders communicate the decision so teams act on it consistently:
 
-These expectations help teams prioritize investments and give leadership a basis for reviewing progress. The organization should periodically assess results and adjust its adoption priorities when necessary.
+- **Charter announcement**: Leadership should announce the decision through an Azure adoption charter or a similar leadership announcement. The charter should state the decision and the business motivations behind it, so teams understand why the organization is adopting Azure. It should also share the resulting strategy, such as Azure's role and the technology preferences, so teams know the direction to follow. Leadership shouldn't announce the decision before business and technical stakeholders agree on the goals and what success looks like, because early alignment prevents miscommunication and costly rework later.
 
-## Next step
+- **Prioritized motivations**: The charter should say which motivations matter most. Common motivations include reducing costs or shifting spending from capital to operational expenses. Others include improving resilience and accelerating innovation. The order of these priorities influences where Azure fits in the technology environment and which solutions teams should prefer.
 
-Based on your strategy, start planning for the cloud.
+- **Outcomes to measure**: Each motivation in the charter should name the business outcome that shows success. These outcomes connect the charter to the success measures that leadership tracks.
+
+## Next steps
+
+Your strategy sets the direction for the next activity, planning for Azure adoption.
 
 > [!div class="nextstepaction"]
 > [Planning for Azure adoption](../plan/azure-adoption-planning.md)

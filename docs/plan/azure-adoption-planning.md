@@ -41,7 +41,7 @@ This individual should oversee progress against the cloud strategy and ensure th
 
 Overall accountability shouldn't replace the operational accountability assigned to individual teams. It should provide a clear escalation point when decisions require organization-wide authority.
 
-## 2.2 Financial management and FinOps
+### 2.2 Financial management and FinOps
 
 *How should we assign financial management responsibilities?* Azure uses consumption-based pricing, so financial management requires ongoing coordination between financial management and the teams that consume Azure resources. The following decisions establish the financial foundation for adoption.
 
@@ -99,7 +99,7 @@ For more information, see [Introduction to cost allocation](/azure/cost-manageme
 
 #### 2.2.5 FinOps
 
-What process should we use to manage cloud spend? Financial management doesn't end when you establish budgets and funding arrangements. Your organization should establish ongoing FinOps practices that connect Azure spending to business value. These practices should involve financial management and the teams responsible for consumption.
+*What process should we use to manage cloud spend?* Financial management doesn't end when you establish budgets and funding arrangements. Your organization should establish ongoing FinOps practices that connect Azure spending to business value. These practices should involve financial management and the teams responsible for consumption.
 
 At a minimum, the organization should establish the following:
 
