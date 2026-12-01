@@ -1,7 +1,7 @@
 ---
 title: Azure identity and access management design area
 description: Learn about the identity and access management design area, which provides best practices to establish the foundation of your public cloud architecture.
-author: soderholmd
+author: stephen-sumner
 ms.author: dsoderholm
 ms.topic: concept-article
 ms.date: 10/15/2025

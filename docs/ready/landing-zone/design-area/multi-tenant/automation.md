@@ -1,8 +1,8 @@
 ---
 title: Automate Azure landing zone across multiple tenants
 description: Learn about the automation considerations and recommendations when handling multiple Microsoft Entra tenants alongside Azure landing zones.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.topic: concept-article
 ms.custom: think-tank

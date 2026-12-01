@@ -1,8 +1,8 @@
 ---
 title: DevOps security considerations overview
 description: See a summary of security considerations including access, agents, workstations, and scanning, for DevOps platforms like Azure DevOps and GitHub.
-author: steved0x
-ms.author: sdanie
+author: stephen-sumner
+ms.author: pnp
 ms.date: 06/23/2022
 ms.topic: concept-article
 ms.custom: internal

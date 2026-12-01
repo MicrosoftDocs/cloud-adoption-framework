@@ -1,8 +1,8 @@
 ---
 title: Azure landing zone design principles
 description: Learn about the design principles that influence the design areas for enterprise-scale landing zone implementations.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 09/03/2025
 ms.topic: concept-article
 ms.custom: think-tank
@@ -43,9 +43,9 @@ Subscription democratization provides a scalable way to accelerate application m
 
 ### Impact of deviation
 
-- [Shared-management vs. centralized operations](../../plan/prepare-organization-for-cloud.md#choose-a-cloud-operating-model). One way to implement this principle transitions operations to business units and workload teams. This reassignment lets workload owners have more control and autonomy over their workloads, within the guardrails of the platform foundation. Organizations that require central operations might not want to delegate control of production environments to workload teams or business units. These organizations might need to modify their [resource organization](./../landing-zone/design-area/resource-org.md) design to deviate from this principle.
+- **Shared-management vs. centralized operations**. One way to implement this principle transitions operations to business units and workload teams. This reassignment lets workload owners have more control and autonomy over their workloads, within the guardrails of the platform foundation. Organizations that require central operations might not want to delegate control of production environments to workload teams or business units. These organizations might need to modify their [resource organization](./../landing-zone/design-area/resource-org.md) design to deviate from this principle.
 
-- **Operating model misalignment.** Azure landing zone reference architecture design assumes a specific management group and subscription hierarchy for all operations management subscriptions. This hierarchy might not align with your [operations approach](../../plan/prepare-organization-for-cloud.md#choose-a-cloud-operating-model). As your organization grows and evolves, your operating model might change. Moving resources into separate subscriptions can lead to complicated technical migrations. Review the [Align](../../ready/enterprise-scale/transition.md) guidance before you commit to an approach.
+- **Operating model misalignment.** Azure landing zone reference architecture design assumes a specific management group and subscription hierarchy for all operations management subscriptions. This hierarchy might not align with your operations approach. As your organization grows and evolves, your operating model might change. Moving resources into separate subscriptions can lead to complicated technical migrations. Review the [Align](../../ready/enterprise-scale/transition.md) guidance before you commit to an approach.
 
 - **Lack of subscription vending process and automation.** If you do not provide a subscription vending process and associated automation, whether self-service or not, application and service teams will be delayed from delivering value for your organization whilst subscriptions are created for them and placed the appropriate Management Group in the hierarchy. If the process for getting new subscriptions is complicated and takes a long time, application and service teams may choose to create subscriptions by themselves via alternative billing accounts and maybe also in non-managed or governed Microsoft Entra tenants, which means shadow IT is now in existence.
 

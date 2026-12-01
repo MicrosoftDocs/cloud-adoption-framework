@@ -9,6 +9,11 @@ ms.date: 02/03/2025
 
 # Sustainability considerations in your cloud strategy
 
+> [!IMPORTANT]
+> **Deprecation notice:** This article is deprecated and is no longer being updated. As a result, the article might no longer represent current best practices. The article will be removed on December 30, 2026, to ensure the Cloud Adoption Framework provides current guidance for decision makers.
+>
+> If you want to save this article, select **Download a PDF** at the bottom left of this page.
+
 Sustainability is an increasingly important performance indicator for organizations. As sustainability becomes a crucial part of organizations' operations across industries, it adds pressure from new stakeholders, challenges existing profit pools, and creates opportunities for new profit pools. Organizations must respond effectively with new types of solutions and technology-enabled approaches.
 
 This transformation is good for business. Research from multiple sources indicates that sustainability front-runners:

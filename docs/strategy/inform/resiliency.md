@@ -9,6 +9,13 @@ ms.date: 02/03/2025
 
 # Resiliency considerations for your cloud strategy
 
+> [!IMPORTANT]
+> **Deprecation notice:** This article is deprecated and is no longer being updated. As a result, the article might no longer represent current best practices. The article will be removed on December 30, 2026, to ensure the Cloud Adoption Framework provides current guidance for decision makers.
+>
+> Use the [Management](/azure/cloud-adoption-framework/manage/protect) guidance instead.
+>
+> If you want to save this article, select **Download a PDF** at the bottom left of this page.
+
 Resiliency is the ability of your infrastructure to maintain functionality and availability despite disruptions or failures. It's a cornerstone of any successful cloud adoption strategy. Design your cloud infrastructure with resiliency in mind to minimize the impact of disruptions. Doing so helps you maintain continuity and reliability in your business operations.
 
 Consider that the more tightly integrated your business is with your technology, the more important the resiliency of that technology is.

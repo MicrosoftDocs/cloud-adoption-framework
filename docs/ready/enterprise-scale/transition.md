@@ -1,8 +1,8 @@
 ---
 title: Transition an existing Azure environment to the Azure landing zone reference architecture
 description: Learn how to onboard existing environments and move resources to the Azure landing zone reference architecture.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.topic: concept-article
 ms.custom: think-tank, csu

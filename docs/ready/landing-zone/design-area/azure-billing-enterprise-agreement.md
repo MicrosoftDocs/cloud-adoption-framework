@@ -1,8 +1,8 @@
 ---
 title: Azure Enterprise Agreement enrollment design area guidance
 description: Understand the Enterprise Agreement enrollments and Microsoft Entra tenants design area.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/18/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article

@@ -1,8 +1,8 @@
 ---
 title: Management groups
 description: Learn about the resource organization and management group design considerations and recommendations.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article

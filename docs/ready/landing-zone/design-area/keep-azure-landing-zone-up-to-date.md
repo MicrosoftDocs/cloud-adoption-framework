@@ -1,8 +1,8 @@
 ---
 title: Keep your Azure landing zone up to date
 description: Learn best practices for keeping your Azure landing zones up to date.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.topic: concept-article
 ms.custom: internal, UpdateFrequency2

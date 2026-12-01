@@ -1,8 +1,8 @@
 ---
 title: Establish common subscription vending product lines
 description: Learn about the benefits of offering different subscription vending product lines to give workload teams the flexibility to deliver their workloads and services effectively.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.topic: concept-article
 ---

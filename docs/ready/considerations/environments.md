@@ -1,7 +1,7 @@
 ---
 title: Environments
 description: Design area guidance for multistage environments.
-author: elbatane
+author: stephen-sumner
 ms.author: elbatane
 ms.date: 06/17/2022
 ms.topic: concept-article

@@ -53,11 +53,28 @@ Testing is critical. Since modernization doesn't add new features, the focus is 
 
 ## Create reusable infrastructure
 
-[!INCLUDE [Steps to create reusable infrastructure](../migrate/includes/create-reusable-infrastructure.md)]
+Once your modernized solution passes all tests in the nonproduction environment, capture the infrastructure setup and configurations as code so you can easily replicate them in production and future environments. Reusable infrastructure means using infrastructure-as-code (IaC) templates and automation for consistency and speed.
+
+1. **Create IaC templates for proven configurations.** Take the final architecture of your test environment (which mirrors what you want in production) and codify it. Use [Bicep](/azure/azure-resource-manager/bicep/overview), [Terraform](/azure/developer/terraform/overview), or [Azure Resource Manager templates](/azure/azure-resource-manager/templates/overview) to define your infrastructure. Parameterize these templates so you can reuse them for different stages, like dev, test, and production, with small tweaks like names or sizes. This setup ensures that the production environment you create matches what you tested. It avoids human error in manually clicking around the Azure portal to create resources. It also means if you ever need to recreate the environment, like for disaster recovery or deploying to new regions, you have the infrastructure deployment ready. For more information, see [CAF Manage - Manage code-based deployments](/azure/cloud-adoption-framework/manage/administer#manage-code-deployments).
+
+2. **Store templates in version control.** Check your infrastructure code into a Git repository (alongside the application code or in a separate repo). Use [GitHub](https://docs.github.com/repositories) or [Azure DevOps](/azure/devops/repos/get-started/) to manage IaC assets with proper version control. Version control enables code reviews, supports team collaboration, and encourages template reuse across projects. This approach provides complete traceability for infrastructure changes and supports rollback capabilities when issues occur.
+
+3. **Automate dependency installation and configuration.** Create scripts or pipeline tasks to deploy these templates and also handle any required configuration or seeding tasks. Use [Azure Pipelines](/azure/devops/pipelines/), [GitHub Actions](https://docs.github.com/actions) to run deployment jobs that take the IaC template and deploy to a target subscription or resource group.
+Automate installing app dependencies, configuring settings, and [secrets management](/azure/key-vault/general/basic-concepts). The goal is one-click (or one-command) environment setup: from nothing to a fully running environment that matches what you tested.
+
+4. **Test the IaC and automation end-to-end.** Use a separate Azure subscription or resource group as a sandbox and practice deploying your entire environment from scratch by using your templates and scripts. Test that your IaC templates, pipelines, and scripts can create the complete infrastructure stack from nothing. Test different deployment scenarios including initial deployment, configuration updates, and rollback procedures to confirm the automation works correctly.
+
+For more information, see [Design a workload development supply chain](/azure/well-architected/operational-excellence/workload-supply-chain) and [Infrastructure as code](/azure/well-architected/operational-excellence/infrastructure-as-code-design) in WAF.
 
 ## Create deployment documentation
 
-[!INCLUDE [Steps to create deployment documentation](../migrate/includes/create-deployment-documentation.md)]
+Even with automation, good documentation around deployments is crucial for audit, onboarding new team members, and future maintenance. Deployment documentation should cover configurations, procedures, and rollback steps in human-readable form.
+
+1. **Document configuration settings and steps.** Record all environment-specific settings, connection strings, service endpoints, and security configurations in accessible documentation. Include step-by-step deployment instructions, prerequisite requirements, and post-deployment validation steps. This documentation enables consistent deployments and supports troubleshooting when issues occur. If a new engineer needs to deploy, they can read this document and follow along or understand the pipeline's output.
+
+2. **Update rollback and recovery procedures.** After you complete your tests, formalize steps to revert changes when deployment issues occur. Include rollback triggers, data backup and restoration procedures, and recovery validation steps. Test rollback and recovery procedures regularly to ensure they work correctly when needed. This preparation reduces downtime.
+
+3. **Collect all this documentation in a central location.** Use SharePoint, GitHub, or a wiki to store this information. Ensure the team and support personnel know where to find it. In a high-stress incident, having clear docs at hand is a lifesaver.
 
 ## Deploy modernization
 

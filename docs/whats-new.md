@@ -3,16 +3,43 @@ title: What's New in Microsoft's Cloud Adoption Framework
 description: Learn about recent updates to Microsoft's Cloud Adoption Framework.
 author: stephen-sumner
 ms.author: pnp
-ms.date: 08/27/2026
-ai-usage: ai-assisted
+ms.date: 11/24/2026
 ms.update-cycle: 180-days
 ms.topic: concept-article
-ms.custom: UpdateFrequency.5, historical
+ai-usage: ai-assisted
 ---
 
 # What's new in Microsoft's Cloud Adoption Framework
 
 Microsoft regularly updates the Cloud Adoption Framework to reflect evolving cloud practices and customer needs. This article highlights recent updates and planned improvements to help you find relevant guidance and make informed cloud adoption decisions.
+
+## December 2026
+
+**Framework reorganization**: We reorganized the Cloud Adoption Framework to make it easier for cloud adoption decision makers to find relevant guidance. The framework now has two main areas:
+
+- [Foundation](./overview.md#foundation): The Foundation provides guidance that every organization adopting Azure should consider. It covers strategy, organizational planning, architecture, governance, security, and management. This guidance helps organizations establish and manage their Azure environment.
+
+- [Common scenarios](./overview.md#common-scenarios): Common scenarios provide guidance for specific cloud adoption goals. They include AI adoption, AI agent adoption, sovereignty, unified data platforms, migration, modernization, and cloud-native development. Organizations can focus on the scenarios that align with their business goals.
+
+As part of this reorganization, we removed the overarching Adopt methodology and moved its migration, modernization, and cloud-native guidance into Common scenarios. The new structure separates the foundational decisions that support Azure adoption from guidance for specific scenarios.
+
+We'll continue simplifying the framework and improving its guidance based on evolving cloud practices and customer needs.
+
+**Updated guidance**: We simplified and refined several areas of the framework to help decision makers focus on the most important decisions and understand how to move forward.
+
+- [Agent](./ai-agents/executive-strategy.md): We streamlined the guidance to help decision makers evaluate whether AI agents are appropriate for their business needs and determine how to approach adoption across their organization.
+
+- [Migration](./migration/readiness-discovery-inventory.md): We reorganized the guidance into a clearer sequence that takes organizations from initial readiness and discovery through migration planning, execution, and evaluation. Each step explains the key decisions and activities needed to move forward.
+
+- [Strategy](./strategy/azure-adoption-strategy.md) and [Plan](./plan/azure-adoption-planning.md): We consolidated each area into a single article focused on the decisions that matter most. The updated guidance emphasizes commonly overlooked challenges and decisions that can affect adoption success. It reduces coverage of familiar planning activities so organizations can focus on areas that need greater attention.
+
+**Roadmap**: We're working on additional improvements to make the framework easier to use and more actionable. These plans reflect current priorities and might change.
+
+- **Azure region selection**: We're improving guidance to help organizations select and approve Azure regions based on business and workload requirements. The guidance will also explain how regional decisions affect the platform landing zone.
+
+- **Azure landing zone architecture**: We're refining the architecture guidance to help decision makers establish an Azure foundation that meets their organization's needs. We'll also separate organization-wide architecture decisions from the implementation and operational guidance intended for platform teams.
+
+- **Monitoring Azure**: We're improving guidance to help organizations establish an effective monitoring and health assessment approach across Azure. The updated guidance will explain where health models fit and how they can help organizations assess the health of their Azure environment.
 
 ## November 2026
 

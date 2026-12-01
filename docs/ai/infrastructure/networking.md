@@ -2,7 +2,7 @@
 title: Networking recommendations for AI on Azure infrastructure
 description: Learn how to configure networking for AI on Azure infrastructure.
 author: stephen-sumner
-ms.author: rajanaki
+ms.author: pnp
 ms.date: 03/18/2025
 ms.topic: concept-article
 ---

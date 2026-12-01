@@ -1,8 +1,8 @@
 ---
 title: Encryption and key management in Azure
 description: Learn about encryption and key management as part of an Azure landing zone
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/18/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article

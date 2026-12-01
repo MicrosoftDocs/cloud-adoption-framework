@@ -1,7 +1,7 @@
 ---
 title: Landing zone regions
 description: Overview of how an Azure landing zone uses regions and how to add or move regions.
-author: johndowns
+author: stephen-sumner
 ms.author: jodowns
 ms.date: 05/21/2024
 ms.topic: concept-article

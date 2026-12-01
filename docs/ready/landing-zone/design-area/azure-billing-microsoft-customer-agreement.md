@@ -1,8 +1,8 @@
 ---
 title: Microsoft customer agreement and Microsoft Entra tenants
 description: Understand mca agreements and Microsoft Entra tenants.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/18/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article
