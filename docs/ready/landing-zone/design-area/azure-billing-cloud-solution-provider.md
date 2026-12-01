@@ -1,8 +1,8 @@
 ---
 title: Cloud Solution Provider service
 description: Learn how to understand Cloud Solution Provider (CSP) service agreements and Microsoft Entra tenants.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/18/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article

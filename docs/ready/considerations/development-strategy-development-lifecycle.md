@@ -1,7 +1,7 @@
 ---
 title: Development lifecycle
 description: Design area guidance for DevOps principles and practices in Azure Landing Zones
-author: elanzel
+author: stephen-sumner
 ms.author: elanzelm
 ms.date: 10/14/2024
 ms.topic: concept-article

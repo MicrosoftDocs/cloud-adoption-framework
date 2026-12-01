@@ -2,7 +2,7 @@
 title: Storage recommendations for AI on Azure infrastructure
 description: Learn how to select storage for AI on Azure infrastructure.
 author: stephen-sumner
-ms.author: rajanaki
+ms.author: pnp
 ms.date: 04/29/2025
 ms.topic: concept-article
 ---

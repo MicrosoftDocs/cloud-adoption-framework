@@ -1,7 +1,7 @@
 ---
 title: Independent software vendor (ISV) considerations for an Azure landing zone
 description: Discuss Independent Software Vendor (ISV) specific considerations for an Azure landing zone.
-author: arsenvlad
+author: stephen-sumner
 ms.author: arsenv
 ms.date: 12/18/2025
 ms.topic: concept-article

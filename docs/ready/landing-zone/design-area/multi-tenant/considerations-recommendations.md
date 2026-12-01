@@ -1,8 +1,8 @@
 ---
 title: Considerations and recommendations for multitenant Azure landing zone scenarios
 description: Learn about the considerations and recommendations when handling multiple Microsoft Entra tenants with Azure landing zones.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/18/2025
 ms.topic: concept-article
 ms.custom:

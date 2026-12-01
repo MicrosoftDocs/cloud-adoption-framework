@@ -1,8 +1,8 @@
 ---
 title: Testing approach for Azure landing zone
 description: Testing approach for Azure landing zone
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 03/31/2025
 ms.topic: concept-article
 ms.custom: think-tank

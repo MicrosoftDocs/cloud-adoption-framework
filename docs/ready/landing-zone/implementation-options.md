@@ -1,8 +1,8 @@
 ---
 title: Platform landing zone implementation options
 description: Determine which Platform landing zone implementation option best fits your requirements.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/12/2025
 ms.topic: concept-article
 ms.custom: internal

@@ -1,8 +1,8 @@
 ---
 title: Scenario- Transition a regional organization environment to the Azure landing zone reference architecture
 description: Learn how to transition existing regional Azure environments comprised of multiple management groups into the Azure landing zone reference architecture.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 
 ms.date: 12/19/2025
 ms.topic: concept-article

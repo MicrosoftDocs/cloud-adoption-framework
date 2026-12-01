@@ -2,7 +2,7 @@
 title: Well-architected considerations for AI on Azure infrastructure
 description: Learn how to design AI on Azure infrastructure.
 author: stephen-sumner
-ms.author: rajanaki
+ms.author: pnp
 ms.date: 03/11/2025
 ms.topic: concept-article
 ---

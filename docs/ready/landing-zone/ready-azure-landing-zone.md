@@ -1,8 +1,8 @@
 ---
 title: Prepare your landing zone for migration
 description: Learn about the tasks that you need to complete after an Azure landing zone deployment to ensure that the technical environment supports migrations.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 08/25/2025
 ms.topic: concept-article
 ms.collection: 
@@ -184,5 +184,4 @@ Consider these additional resources to prepare for migration:
 
 - [Prepare an initial corporate policy that's defined and well understood](../../govern/guides/standard/initial-corporate-policy.md)
 - [Create an adequate plan for Azure billing](../../ready/landing-zone/design-area/azure-billing-microsoft-entra-tenant.md)
-- [Ensure that you have proper organizational alignment](../../plan/prepare-organization-for-cloud.md) and [a plan to manage it](../../manage/index.md)
 - [Define a naming convention](/azure/cloud-adoption-framework/ready/azure-best-practices/resource-naming) and [tagging strategy](/azure/cloud-adoption-framework/ready/azure-best-practices/resource-tagging)

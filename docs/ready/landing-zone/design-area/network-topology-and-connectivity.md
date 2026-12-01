@@ -1,8 +1,8 @@
 ---
 title: Overview of network topology and connectivity for Azure
 description: Examine key design considerations and best practices surrounding networking and connectivity.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article

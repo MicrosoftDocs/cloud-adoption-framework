@@ -1,0 +1,23 @@
+items:
+- name: Migration guidance
+  expanded: true
+  items:
+  - name: 1. Planning
+    expanded: true
+    items:
+    - name: Discovery
+      href: readiness-discovery-inventory.md
+    - name: Strategies (8 Rs)
+      href: rationalization-strategies.md
+    - name: Assessment
+      href: business-case-assessment.md
+    - name: Waves
+      href: roadmap-waves.md
+  - name: 2. Preparation
+    href: preparation-compatibility.md
+  - name: 3. Execution (cutover)
+    href: execution-cutover.md
+  - name: 4. Evaluation and decommissioning
+    href: evaluation-decommission.md
+  - name: Workload migration scenarios
+    href: /azure/migration/

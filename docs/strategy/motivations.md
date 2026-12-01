@@ -10,6 +10,13 @@ ms.update-cycle: 1095-days
 
 # Determine your motivations, mission, and objectives
 
+> [!IMPORTANT]
+> **Deprecation notice:** This article is deprecated and is no longer being updated. As a result, the article might no longer represent current best practices. The article will be removed on December 30, 2026, to ensure the Cloud Adoption Framework provides current guidance for decision makers.
+>
+> Use the new [Strategy](../strategy/azure-adoption-strategy.md) guidance instead.
+>
+> If you want to save this article, select **Download a PDF** at the bottom left of this page.
+
 This article helps you understand and define motivations, mission, and objectives for your cloud adoption strategy. These are crucial for IT decision-makers and executives because they help ensure alignment with strategic business objectives, maximize return on investment, and inform decisions.
 
 :::image type="content" source="./media/caf-strategy-overview.svg" alt-text="Diagram that shows how to best consume the Cloud Adoption Framework Strategy guidance." border="false":::

@@ -1,7 +1,7 @@
 ---
 title: Improve landing zone governance
 description: Improve landing zone governance. To improve landing zone governance, discover a list of landing zone best practices and examples.
-author: asudbring
+author: stephen-sumner
 ms.author: allensu
 ms.date: 06/19/2025
 ms.topic: concept-article

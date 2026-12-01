@@ -10,6 +10,13 @@ ms.update-cycle: 1095-days
 
 # Prepare for organizational alignment
 
+> [!IMPORTANT]
+> **Deprecation notice:** This article is deprecated and is no longer being updated. As a result, the article might no longer represent current best practices. The article will be removed on December 30, 2026, to ensure the Cloud Adoption Framework provides current guidance for decision makers.
+>
+> Use the [Strategy](../strategy/azure-adoption-strategy.md) guidance instead.
+>
+> If you want to save this article, select **Download a PDF** at the bottom left of this page.
+
 Organizational alignment is important to ensure a collective buy-in to the strategies you're planning to execute on. To ensure you have the required support throughout your cloud adoption journey, consider getting a few key stakeholders involved early on, and expand your leadership buy-in as you iterate on your strategy execution.
 
 :::image type="content" source="./media/caf-strategy-overview.svg" alt-text="Diagram that shows how to best consume the Cloud Adoption Framework Strategy guidance." border="false":::
@@ -132,8 +139,3 @@ Consider the following:
 - _Promote integrated partnerships_. Treat your cloud provider and key ISVs as part of an integrated partnership that can help you deliver your strategy, rather than as a supplier that's accountable for delivering to a contract.  
 
 - _Regularly meet_. Set up a regular cadence with stakeholders from partner organizations and understand how they contribute to meeting KPIs and KRs, as well as other opportunities for collaboration.
-
-## Next steps
-
-> [!div class="nextstepaction"]
-> [Inform your cloud adoption strategy](./inform/cost-efficiency.md)

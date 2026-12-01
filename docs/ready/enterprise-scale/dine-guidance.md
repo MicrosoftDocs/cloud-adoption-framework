@@ -1,8 +1,8 @@
 ---
 title: Adopt policy-driven guardrails
 description: Understand how to adopt policy-driven guardrails in the Azure landing zone.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.topic: concept-article
 ms.custom: think-tank

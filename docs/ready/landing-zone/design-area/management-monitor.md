@@ -1,8 +1,8 @@
 ---
 title: Monitor Azure platform landing zone components
 description: Learn how to deploy baseline monitoring for your Azure platform services to ensure availability, reliability, security, and scalability.
-author: jtracey93
-ms.author: jatracey
+author: stephen-sumner
+ms.author: pnp
 ms.date: 12/19/2025
 ms.update-cycle: 180-days
 ms.topic: concept-article

@@ -1,7 +1,7 @@
 ---
 title: Landing zone identity and access management
 description: Learn about considerations and recommendations for implementing identity and access control within Azure workload landing zones and platform landing zone.
-author: soderholmd
+author: stephen-sumner
 ms.author: dsoderholm
 ms.topic: concept-article
 ms.date: 10/15/2025
