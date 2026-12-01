@@ -150,8 +150,6 @@ If you don't intend to inspect traffic, no changes are needed. However, if you a
 
 As part of deploying your landing zone, you have provisioned policies that enroll your resources in Azure Monitor Logs. But you must also create alerts for your landing zone resources.
 
-To implement alerts, you can deploy the [Azure Monitor baseline for landing zones](https://azure.github.io/azure-monitor-baseline-alerts/patterns/alz). Use this deployment to get alerts based on common scenarios for landing zone management, such as connectivity resources and service health.
-
 You can also deploy your own custom alerting for resources if your needs deviate from what's in the baseline.
 
 ## Prepare your landing zone for sovereign workload migrations
