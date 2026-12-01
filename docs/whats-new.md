@@ -23,7 +23,7 @@ Microsoft regularly updates the Cloud Adoption Framework to reflect evolving clo
 
 As part of this reorganization, we removed the overarching Adopt methodology and moved its migration, modernization, and cloud-native guidance into Common scenarios. The new structure separates the foundational decisions that support Azure adoption from guidance for specific scenarios.
 
-We'll continue simplifying the framework and improving its guidance based on evolving cloud practices and customer needs.
+We'll continue simplifying the framework and improving its guidance based on evolving cloud practices and customer needs. For the new diagram depicting this new structure, see [What is the Cloud Adoption Framework?](./overview.md)
 
 **Updated guidance**: We simplified and refined several areas of the framework to help decision makers focus on the most important decisions and understand how to move forward.
 
