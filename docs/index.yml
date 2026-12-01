@@ -1,12 +1,12 @@
 ### YamlMime:Hub
 
-title: Cloud Adoption Framework for Microsoft
+title: Cloud Adoption Framework for Azure
 summary: Proven guidance to help decision makers ensure their organization is successful in Azure.
 brand: azure
 
 metadata:
 
-  title: Cloud Adoption Framework for Microsoft
+  title: Cloud Adoption Framework for Azure
   description: Proven guidance to help decision makers ensure their organization is successful in Azure.
   services: cloud-adoption-framework
   author: stephen-sumner
