@@ -10,6 +10,13 @@ ms.custom: internal
  
 # Landing zone regions
 
+> [!IMPORTANT]
+> **Deprecation notice:** This article is deprecated and is no longer being updated. As a result, the article might no longer represent current best practices. The article will be removed on December 30, 2026, to ensure the Cloud Adoption Framework provides current guidance for decision makers.
+>
+>For replacement guidance, see the new [Region planning in an Azure landing zone](../../architecture/region-planning-expansion.md)
+>
+> To save this article, select **Download a PDF** at the bottom left of this page or download the files from [GitHub](https://github.com/MicrosoftDocs/cloud-adoption-framework/blob/main/docs/ready/considerations/regions.md).
+
 This article explains how landing zones use Azure regions. The Azure landing zone architecture is region-agnostic, but you need to specify Azure regions to deploy your Azure landing zone architecture. The following guidance describes how to add a region to an existing landing zone and also provides considerations for when you migrate your Azure estate to a different region.
 
 In some situations, you should deploy applications into multiple Azure regions to support your high availability and disaster recovery business requirements. You might not have an immediate need for multi-region applications, but you should design your Azure landing zone platform to support multiple regions, especially for connectivity, identity, and management services. Ensure that you can quickly enable and support multi-region workload landing zones.

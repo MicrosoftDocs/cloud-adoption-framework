@@ -98,28 +98,18 @@ items:
               href: ready/landing-zone/design-area/resource-org.md
             - name: Management groups
               href: ready/landing-zone/design-area/resource-org-management-groups.md
+            - name: Region selection
+              href: architecture/region-planning-expansion.md
             - name: Subscriptions
               href: ready/landing-zone/design-area/resource-org-subscriptions.md
             - name: Application environments
-              href:  ready/landing-zone/design-area/management-application-environments.md
-            - name: Modify a landing zone to meet requirements across multiple locations
-              href: ready/landing-zone/landing-zone-multinational.md
-            - name: Tailoring the Azure landing zone architecture
-              href: ready/landing-zone/tailoring-alz.md
-            - name: Adopt policy-driven guardrails
-              href: ready/enterprise-scale/dine-guidance.md
-            - name: Additional information
-              items:
-              - name: Define your naming convention
-                href: ready/azure-best-practices/resource-naming.md
-              - name: Abbreviations for Azure resources
-                href: ready/azure-best-practices/resource-abbreviations.md
-              - name: Define your tagging strategy
-                href: ready/azure-best-practices/resource-tagging.md
-            - name: Design options for specific use cases
-              items:
-              - name: Create your initial subscriptions
-                href: ready/azure-setup-guide/initial-subscriptions.md
+              href: ready/landing-zone/design-area/management-application-environments.md
+            - name: Naming convention
+              href: ready/azure-best-practices/resource-naming.md
+            - name: Tagging strategy
+              href: ready/azure-best-practices/resource-tagging.md
+            - name: Abbreviations
+              href: ready/azure-best-practices/resource-abbreviations.md
 
           - name: Network topology and connectivity
             items:
@@ -204,6 +194,10 @@ items:
             items:
             - name: Overview
               href: ready/landing-zone/design-area/governance.md
+            - name: Regulatory compliance
+              href: ready/landing-zone/landing-zone-multinational.md
+            - name: Adopt policy-driven guardrails
+              href: ready/enterprise-scale/dine-guidance.md
             - name: Track costs
               href: ready/azure-best-practices/track-costs.md
             - name: Optimize your cloud investment
@@ -262,6 +256,8 @@ items:
           items:
           - name: ISV considerations for Azure landing zone
             href: ready/landing-zone/isv-landing-zone.md
+          - name: Tailoring the Azure landing zone architecture
+            href: ready/landing-zone/tailoring-alz.md
           - name: Get landing zone help
             href: ready/landing-zone/partner-landing-zone.md
         - name: Align
@@ -289,7 +285,7 @@ items:
             href: ready/enterprise-scale/testing-approach.md
           - name: Azure landing zone sandbox environments
             href: ready/considerations/sandbox-environments.md
-          - name: Azure landing zone regions
+          - name: Azure landing zone regions (deprecated)
             href: ready/considerations/regions.md
           - name: Use infrastructure as code to update an Azure landing zone
             href: ready/considerations/infrastructure-as-code-updates.md
@@ -297,8 +293,6 @@ items:
             items:
             - name: Overview
               href: ready/considerations/landing-zone-governance.md
-            - name: Naming and tagging standards
-              href: ready/azure-best-practices/resource-naming.md
             - name: Track costs across workloads
               href: ready/azure-best-practices/track-costs.md
             - name: Scale with multiple subscriptions

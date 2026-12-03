@@ -101,7 +101,7 @@ The following shows the Azure landing zones architecture management group hierar
 
 ## Next step
 
-Learn how to use subscriptions when you plan a large-scale Azure adoption.
+Establish where workloads can operate and determine the shared platform resources needed to support them.
 
 > [!div class="nextstepaction"]
-> [Subscriptions](resource-org-subscriptions.md)
+> [Region planning](../../../architecture/region-planning-expansion.md)
