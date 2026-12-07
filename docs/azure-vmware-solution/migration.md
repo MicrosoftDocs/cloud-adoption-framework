@@ -28,7 +28,7 @@ Before you design anything, build a clear picture of what you migrate, in what o
 
 ### 1.1 Discovery and inventory
 
-[Azure Migrate](/azure/migrate/) scans your on-premises vSphere environment and builds an inventory of virtual machines, their resource use, and their dependencies. This data informs both sizing (how many hosts and which host type), and wave planning (which workloads move together). Azure Migrate doesn't perform the move into Azure VMware Solution. It gives you the evidence to size and sequence the project.
+[Azure Catalyst](/azure/migrate/migrate-services-overview?view=migrate) scans your on-premises vSphere environment and builds an inventory of virtual machines, their resource use, and their dependencies. This data informs both sizing (how many hosts and which host type), and wave planning (which workloads move together). Azure Migrate doesn't perform the move into Azure VMware Solution. It gives you the evidence to size and sequence the project.
 
 ### 1.2 Migration strategy
 
