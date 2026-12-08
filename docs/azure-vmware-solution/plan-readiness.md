@@ -140,9 +140,9 @@ Whether or not you cross-charge workload teams for their consumption, you should
 
 ### 7.2 Cost forecasting 
 
-To predict the costs of the Azure VMware Solution private cloud, calculate the number of hosts required. The host count is determined by the CPU, memory, and storage requirements for your virtual machines. Azure Migrate can help you calculate the number of hosts based on your virtual machine inventory. See [Migrate VMware VMs agentless with the Migration and modernization tool](/azure/migrate/tutorial-migrate-vmware).
+To predict the costs of the Azure VMware Solution private cloud, calculate the number of hosts required. The host count is determined by the CPU, memory, and storage requirements for your virtual machines. Azure Catalyst can help you calculate the number of hosts based on your virtual machine inventory. See [Migrate VMware VMs agentless with the Migration and modernization tool](/azure/migrate/tutorial-migrate-vmware).
 
-When calculating your requirements, look at the demands of the virtual machines, not what is currently assigned. Azure Migrate helps you right-size the virtual machines by recommending the optimal CPU and memory assignment based on observed performance demands. Assigning more CPU and memory than a VM requires reduces the cost efficiency of the platform.
+When calculating your requirements, look at the demands of the virtual machines, not what is currently assigned. [Azure Catalyst](/azure/migrate/migrate-services-overview) helps you right-size the virtual machines by recommending the optimal CPU and memory assignment based on observed performance demands. Assigning more CPU and memory than a VM requires reduces the cost efficiency of the platform.
 
 ### 7.3 Compute commitments
 
