@@ -32,6 +32,26 @@ Adopting [Zero Trust](/security/zero-trust/zero-trust-overview) as a strategy he
 
 If you apply these principles across the cloud adoption process, the transformation to modern security can be a smoother experience for the entire organization. See [Modernize your security posture](/security/zero-trust/adopt/rapidly-modernize-security-posture).
 
+## AI and post-quantum cryptography
+
+*How should we prepare for AI-driven and quantum computing threats to cryptography?*
+
+AI-assisted cryptanalysis could accelerate the discovery of weaknesses in cryptographic algorithms. Future quantum computers could break some widely used algorithms. These threats put sensitive data and critical systems at risk. Decision makers should establish a funded cryptographic agility program to address current weaknesses and prepare for post-quantum cryptography (PQC).
+
+- **Strategy and mandate:** *What should our message be to the organization?* Leadership should appoint an executive sponsor and a program owner. The program should have a clear mandate to assess cryptographic risk, establish modernization priorities, and coordinate the transition to PQC.
+
+- **Process:** *What process should we use?* Teams should inventory cryptographic dependencies and prioritize systems based on exposure, data sensitivity, and business impact. They should address existing weaknesses and establish a phased modernization plan based on risk and technology readiness. New workloads and major upgrades should support cryptographic agility to avoid extensive redesign. Teams should validate vendor support and test compatibility before deployment. Systems that can't be updated need alternative protections, replacement, or documented risk acceptance.
+
+- **Timeline:** *How urgently should we act and how long might it take?* Discovery and risk assessment should start now. Teams should prioritize immediate improvements to existing cryptographic protections and plan PQC adoption based on risk and vendor readiness. SaaS and PaaS services might receive new capabilities through provider updates. Customer-managed workloads and legacy infrastructure can require longer transitions.
+
+- **Cost:** *What investment is required?* Costs depend on the extent of cryptographic dependencies and the changes needed to address them. Leadership should fund the initial inventory and risk assessment before approving a full migration budget. Teams should use the findings to estimate modernization costs and align changes with planned upgrades. Procurement should require credible vendor upgrade paths to reduce future replacement costs.
+
+- **Skills and accountability:** *What skills do we need?* The program requires expertise in cryptography, public key infrastructure (PKI), and network protocols. Security and infrastructure teams should assess technical dependencies and plan changes. Risk and compliance teams should assess exposure and applicable requirements. Procurement and vendor management teams should track supplier readiness. Leadership should assign clear responsibilities and address skills gaps through training or specialist support.
+
+- **Product support:** *What capabilities can help?* Product and platform updates can provide quantum-resistant cryptographic capabilities as they become available. Teams should assess vendor roadmaps and confirm supported algorithms and configuration requirements. Customer-managed workloads might require updates to cryptographic libraries or supporting infrastructure. Product support doesn't guarantee protection across an entire solution.
+
+For detailed guidance on establishing a cryptographic agility program and planning PQC adoption, see [Plan cryptographic agility and post-quantum readiness](/security/saf/foundations/post-quantum-cryptography-readiness). Customers with Microsoft Entra ID can use [Secure Now](https://sip.security.microsoft.com/secure-now) for product-specific actions.
+
 ## Defining a strategy for incident preparedness and response
 
 Establish a clear vision and well-defined, specific objectives for cloud security readiness. Focus on creating security capacity and developing security skills. Align your incident preparedness and response strategy to the overall business strategy to ensure that the business strategy isn't impeded by security. Understand business requirements for reliability and performance to ensure that your strategy can accommodate those requirements while creating the necessary technology foundation to prepare for and respond to incidents.
