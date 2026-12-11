@@ -12,8 +12,6 @@ ms.custom: UpdateFrequency2
 
 This article explains how to administer your Azure cloud estate to ensure operational health. You need strong administrative control over your cloud operations to ensure the cloud aligns with your business objectives.
 
-:::image type="content" source="./media/caf-manage-administer.svg" alt-text="Diagram showing the CAF Manage process: ready, administer, monitor, and protect (RAMP)." lightbox="./media/caf-manage-administer.svg" border="false":::
-
 ## Identify your management scope
 
 Management responsibilities vary by deployment model. Use the following table to identify your management responsibilities for infrastructure (IaaS), platform (PaaS), software (SaaS), and on-premises deployments.
@@ -226,3 +224,8 @@ Where you use virtual machines, you need to also manage the operating system. Fo
 1. **Update operating systems.** You need to [manage guest updates and host maintenance](/azure/virtual-machines/updates-maintenance-overview) to ensure the operating systems are up to date for security purposes.
 
 1. **Monitor in-guest operations.** Use the [Azure Change Tracking and Inventory service](/azure/azure-change-tracking-inventory/overview-monitoring-agent) to enhance the auditing and governance for in-guest operations. It monitors changes and provides detailed inventory logs for servers across Azure, on-premises, and other cloud environments.
+
+## Next step
+
+> [!div class="nextstepaction"]
+> [Azure-wide monitoring](./monitor.md)

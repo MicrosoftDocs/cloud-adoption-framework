@@ -4314,6 +4314,31 @@
       "source_path": "docs/resources/tools-templates.md",
       "redirect_url": "/azure/cloud-adoption-framework/overview",
       "redirect_document_id": false
+    },
+    {
+      "source_path": "docs/manage/ready-cloud-operations.md",
+      "redirect_url": "/azure/cloud-adoption-framework/management/ready-cloud-operations",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "docs/manage/administer.md",
+      "redirect_url": "/azure/cloud-adoption-framework/management/administer",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "docs/manage/monitor.md",
+      "redirect_url": "/azure/cloud-adoption-framework/management/monitor",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "docs/manage/protect.md",
+      "redirect_url": "/azure/cloud-adoption-framework/management/protect",
+      "redirect_document_id": true
+    },
+    {
+      "source_path": "docs/ready/landing-zone/design-area/management-monitor.md",
+      "redirect_url": "/azure/cloud-adoption-framework/platform/monitoring",
+      "redirect_document_id": true
     }
    ]  
 }
