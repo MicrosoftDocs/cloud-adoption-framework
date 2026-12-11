@@ -12,8 +12,6 @@ ms.custom: UpdateFrequency2
 
 This article provides best practices for maintaining the reliability and security of your Azure cloud estate. Reliability ensures your cloud services remain operational with minimal downtime. Security safeguards the confidentiality, integrity, and availability of your resources. Both reliability and security are critical for successful cloud operations.
 
-:::image type="content" source="./media/caf-manage-protect.svg" alt-text="Diagram showing the CAF Manage process: ready, administer, monitor, and protect (RAMP)." lightbox="./media/caf-manage-protect.svg" border="false":::
-
 ## Manage reliability
 
 Reliability management involves using redundancy, replication, and defined recovery strategies to minimize downtime and protect your business. *Table 1* provides an example of three workload priorities, reliability requirements (uptime SLO, max downtime, redundancy, load balancing, replication), and example scenarios that align with service-level objectives (SLOs)
@@ -47,7 +45,7 @@ Clearly defined reliability requirements are critical for uptime targets, recove
 
 1. **Assign uptime service level objective (SLO) to all workloads.** Your SLO influences your architecture, data management strategies, recovery processes, and costs. Establish uptime targets according to workload priority. Higher-priority workloads require stricter uptime goals.
 
-1. **Identify service level indicators (SLIs).** Use SLIs to measure uptime performance against your SLO. Examples include [service health monitoring](./monitor.md#monitor-service-health) and [error rates](./monitor.md#monitor-code-and-runtime).
+1. **Identify service level indicators (SLIs).** Use SLIs to measure uptime performance against your SLO. Examples include service health monitoring and error rates.
 
 1. **Assign a recovery time objective (RTO) to all workloads.** The RTO defines the maximum acceptable downtime for your workload. RTO should be shorter than your annual downtime allowance. For example, an uptime SLO 99.99% requires less than 52 minutes of annual downtime (4.32 minutes per month). To assign an RTO, follow these steps:
 
@@ -173,7 +171,7 @@ Recovering from a failure requires a clear strategy to restore services quickly 
 
 1. **Detect failures.** Adopt a proactive approach to identifying outages quickly, even if this method increases false positives. Prioritize customer experience by minimizing downtime and maintaining user trust.
 
-	1. **Monitor failures.** Monitor workloads to detect outages within one minute. Use [Azure Service Health](/azure/service-health/overview) and [Azure Resources Health](/azure/service-health/resource-health-overview) and use [Azure Monitor alerts](./monitor.md#configure-alerting) to notify relevant teams. Integrate these alerts with Azure DevOps or IT Service Management (ITSM) tools.
+	1. **Monitor failures.** Monitor workloads to detect outages within one minute. Use [Azure Service Health](/azure/service-health/overview) and [Azure Resources Health](/azure/service-health/resource-health-overview). Use [alerts](./monitor.md#configure-alerting) to notify relevant teams and health modeling. Integrate these alerts with Azure DevOps or IT Service Management (ITSM) tools.
 
 	1. **Collect service level indicators (SLIs).** Track performance by defining and gathering metrics that serve as SLIs. Ensure your teams use these metrics to measure workload performance against your service level objectives (SLOs).
 
@@ -224,3 +222,15 @@ Adopt a process and tools to recover from security incidents, such as ransomware
 1. **Analyze security incidents.** After each incident, review threat intelligence and update your incident response plan based on lessons learned and insights from public resources, such as the [MITRE ATT&CK](https://attack.mitre.org/) knowledge base. Evaluate the effectiveness of your vulnerability management and detection tools and refine strategies based on post-incident analysis.
 
 For more information, see [Manage incident response (CAF Secure)](/azure/cloud-adoption-framework/secure/manage#managing-incident-preparedness-and-response).
+
+## Next step
+
+You reached the end of the Azure-wide management guidance for decision makers. Reassess your organization's priorities to determine where to focus next.
+
+You can revisit other areas of the Azure foundation to address remaining needs or explore operational standards for common workloads to apply your foundational decisions.
+
+- [Azure foundation](../overview.md#foundation)
+- [Common scenarios](../overview.md#common-scenarios)
+
+
+

@@ -13,8 +13,6 @@ ms.custom: UpdateFrequency2
 
 This article explains how to plan, configure, and optimize monitoring across Azure while integrating data from other clouds, on-premises, and edge environments. Monitoring your Azure cloud estate involves continuously observing and analyzing the performance, health, and security of your cloud resources and applications.
 
-:::image type="content" source="./media/caf-manage-monitor.svg" alt-text="Diagram showing the CAF Manage process: ready, administer, monitor, and protect (RAMP)." lightbox="./media/caf-manage-monitor.svg" border="false":::
-
 ## Identify your monitoring scope
 
 Monitoring responsibilities vary by deployment model. Use the following table to identify your monitoring responsibilities for infrastructure (IaaS), platform (PaaS), software (SaaS), and on-premises deployments.
@@ -181,3 +179,14 @@ Visualize monitoring data refers to creating dashboards and reports that present
 1. **Develop monitoring dashboards.** Use [Azure Monitor workbooks](/azure/azure-monitor/visualize/workbooks-create-workbook) and create [Azure portal dashboards](/azure/azure-portal/azure-portal-dashboards). Dashboards present quick insights at a glance. Workbooks let you dive deeper into data with custom queries and analysis. Use dashboards for broad overviews. Use workbooks for detailed troubleshooting or advanced monitoring. If you use Grafana, use [Managed Grafana](/azure/managed-grafana/overview).
 
 1. **Tailor visualizations.** Customize charts and reports to different audiences, whether segmented by team (enterprises) or by overall business impact (startups).
+
+## Next step
+
+> [!div class="nextstepaction"]
+> [Azure-wide protection](./protect.md)
+
+## Related resources
+
+- [Platform monitoring](../platform/monitoring.md)
+- [Azure Monitor overview](/azure/azure-monitor/fundamentals/overview)
+- [Azure Monitor health models](/azure/azure-monitor/health-models/overview)
